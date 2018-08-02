@@ -1,0 +1,44 @@
+# Currency tradePair
+
+* Request Description: Get the current currency pair query order limit real-time data
+
+* Request address: /api/trade/tradePair/${path}
+
+* Request Type: POST
+
+* Stitching parameters:
+
+  | name | type | required | description |
+  | :--- | :--- | :--- | :--- |
+  | ${path}| String | yes | Currency Pair Name (ETH_BTC),Please refer to the currency pair in the market table. |
+
+* Return value description:
+
+  | name | type | description |
+  | :--- | :--- | :--- |
+  | success| Boolean |Request success or not|
+  | ret| String | corresponding code |
+  | msg| String | prompt information|
+  |minTradeNum|String |minimum order quantity|
+  |minTradeCap|String |minimum order amount|
+  |currencyDigitalNum|Integer|order maximum number of decimal places|
+
+* Example:
+
+```
+# request
+   POST https://api.5iquant.org/api/trade/tradePair/ETH_BTC
+## Request body:
+          Version=01
+# response
+{
+   "success": true,
+   "ret": "200",
+   "msg":"",
+   "data":{
+     "minTradeNum": "0.005",
+     "minTradeCap":"0.00001",
+     "currencyDigitalNum": 6
+   }
+}
+```
