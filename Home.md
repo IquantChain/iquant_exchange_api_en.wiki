@@ -4,7 +4,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 
 
 ### Introduction to HTTP API
-* [API 中文文档 ](https://github.com/IquantChain/iquant_exchange_api_en/wiki)
+* [API 中文文档 ](https://github.com/IquantChain/iquant_exchange_api/wiki)
 * [API call description (must read)](01API_call_instruction)<br>
 * [Code Error Description](02error_code)<br>
 * [Common Parameter Description](03public_parameter)<br>
