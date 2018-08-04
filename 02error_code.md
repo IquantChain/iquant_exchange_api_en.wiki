@@ -8,3 +8,6 @@
   | 101 | String | Current limiting state|
   | 402 |String| Wrong transaction data entered|
   | 405 | String| Parameter error|
+  | 1001| String| Too many decimal digits for price|
+  | 1002| String| Too many decimal digits for amount|
+  | 1003| String| The number of orders is too small|
