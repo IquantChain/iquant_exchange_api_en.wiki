@@ -10,6 +10,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Common Parameter Description](03public_parameter)<br>
 **Market API**
 * [Market List](11market_list)<br>
+* [Quote Infos](08quote infos)<br>
 * [Latest Deal](20latest_deal)<br>
 * [Acquire K-Line Data](05market_history)<br>
 * [EntrustedRecord](07entrustedRecord)<br>
