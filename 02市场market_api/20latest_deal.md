@@ -2,7 +2,7 @@
 
 * Request Description: Get my latest transaction real-time data
 
-* Request address: /api/trade/theLastDeal/${path}
+* Request address: https://api.5iquant.org/api/trade/theLastDeal/${path}
 
 * Request Type: POST
 
@@ -30,8 +30,7 @@
 ```
 # request
   POST https://api.5iquant.org/api/trade/theLastDeal/ETH_BTC
-```
-```
+
 # response
 {
   "success": true,
