@@ -2,7 +2,7 @@
 
 * Request Description: Get market table data in real time
 
-* Request address: /api/market/list
+* Request address: https://api.5iquant.org/api/market/list
 
 * Request Type: POST
 
@@ -27,8 +27,8 @@
    POST https://api.5iquant.org/api/market/list
    #Request.Body
    {
-     version=01
-   }
+     "version":"01"
+   };
 ```
 ```
 # response
