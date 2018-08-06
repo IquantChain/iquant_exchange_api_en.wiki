@@ -2,7 +2,7 @@
 
 * Request Description: Get real-time data of my historical transactions
 
-* Request address: /api/trade/iqtexHistoryTradeList
+* Request address: https://api.5iquant.org/api/trade/iqtexHistoryTradeList
 
 * Request Type: POST
 
@@ -42,10 +42,13 @@
   POST https://api.5iquant.org/api/trade/iqtexHistoryTradeList
   #Request.Body
   {
-    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyId=0&version=01
-  }
-```
-```
+    "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
+    "start":"0",
+    "limit":"10",
+    "currencyId":"0"，
+    "version":"01"
+  };
+
 # response
 {
   "success": true,
