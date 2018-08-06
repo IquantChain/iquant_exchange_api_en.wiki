@@ -2,7 +2,7 @@
 
 * Request Description: Get current commissioned real-time data
 
-* Request address: /api/trade/myOrders/${path}
+* Request address: https://api.5iquant.org/api/trade/myOrders/${path}
 
 * Request Type: POST
 
@@ -37,8 +37,9 @@
   POST https://api.5iquant.org/api/trade/myOrders/ETH_BTC
   #Request.Body
   {
-    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01
-  }
+    "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
+    "version":"01"
+  };
 # response
 {
   "success": true,
