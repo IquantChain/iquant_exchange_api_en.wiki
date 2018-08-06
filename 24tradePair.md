@@ -2,7 +2,7 @@
 
 * Request Description: Get the current currency pair query order limit real-time data
 
-* Request address: /api/trade/tradePair/${path}
+* Request address: https://api.5iquant.org/api/trade/tradePair/${path}
 
 * Request Type: POST
 
@@ -29,7 +29,9 @@
 # request
    POST https://api.5iquant.org/api/trade/tradePair/ETH_BTC
 ## Request body:
-          Version=01
+{
+          "version":"01"
+};
 # response
 {
    "success": true,
