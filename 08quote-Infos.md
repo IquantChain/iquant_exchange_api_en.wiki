@@ -4,8 +4,6 @@
 
 * Request type：GET 
 
-* Signature required：No 
-
 * Request Url：https://api.5iquant.org/api/01/market/quoteInfos
 
 * Request parameter: None
@@ -127,8 +125,6 @@
 * Request description：Get quote information for a currency pair in the market
 
 * Request type：GET 
-
-* Signature required：No 
 
 * Request Url：https://api.5iquant.org/api/01/market/currencyQuote
 
