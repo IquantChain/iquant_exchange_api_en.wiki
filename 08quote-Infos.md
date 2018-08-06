@@ -1,4 +1,4 @@
-# quote infos
+# Quote infos
 
 * Request description：Obtain information on the price of all currencies on the market
 
