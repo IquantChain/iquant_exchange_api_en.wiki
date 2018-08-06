@@ -2,7 +2,7 @@
 
 * Request Description: Order
 
-* Request address: /api/trade/submitOrder
+* Request address: https://api.5iquant.org/api/trade/submitOrder
 
 * Request Type: POST
 
@@ -36,9 +36,8 @@ POST https://api.5iquant.org/api/trade/submitOrder
   "num":"2",
   "price":"200",
   "type":"buy"
-}
-```
-```
+};
+
 # response
 {
    "success": true,
