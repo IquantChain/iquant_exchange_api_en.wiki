@@ -2,7 +2,7 @@
 
 * Request Description: Get current transaction real-time data
 
-* Request address: /api/trade/myTrades/${path}
+* Request address: https://api.5iquant.org/api/trade/myTrades/${path}
 
 * Request Type: POST
 
@@ -38,14 +38,15 @@
   POST https://api.5iquant.org/api/trade/myTrades/ETH_BTC
   #Request.Body
   {
-    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01
-  }
+    "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
+    "version":"01"
+  };
 
 # response
 {
   "success": true,
   "ret": "200",
-  "msg": "查询成功",
+  "msg": "Query was successful",
   "data":[{
 		"addTime": "2018-07-31 18:08:35",
 		"money": "0.536317",
