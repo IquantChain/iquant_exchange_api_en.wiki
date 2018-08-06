@@ -42,7 +42,7 @@
          "DASH_CNT",
          "BCH_CNT",
          "QTUM_CNT",
-         "SKY_CNT",
+         "SKY_CNT"
      ]
 }
 ```
