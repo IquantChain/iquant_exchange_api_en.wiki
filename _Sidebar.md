@@ -16,6 +16,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [EntrustedRecord](07entrustedRecord)<br>
 **Account API**
 * [Query login information](04get_login_information)<br>
+* [My Current Assets](14my_current_assets)<br>
 * [Coin assets](coin_assets)<br>
 **Transaction API**
 * [Currency tradePair](24tradePair)<br>
