@@ -34,7 +34,7 @@ Coin asset
   POST https://api.5iquant.org/api/assets/iqtCurrencyUser
 ## Request.Body:
     {
-       Version=01&access_token=12e6b4d9-28cd-40b7-8205-bbb20def1245
+       version=01&access_token=12e6b4d9-28cd-40b7-8205-bbb20def1245
     };
 
 # response
