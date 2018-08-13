@@ -12,7 +12,7 @@
   | :--- | :--- | :--- | :--- |
   |start|Number|no|page load, default 0|
   |limit|Number|no|How many data per page,default 10|
-  |currencyId|Number|no|pass the corresponding currencyId (currency pair Id) according to user requirements,default 0|
+  |currencyName|String|no|pass the corresponding currencyName (currency pair Name) according to user requirements,Default 0 means checking all.|
 
 * Return value description:
 
@@ -46,11 +46,7 @@
   POST https://api.5iquant.org/api/trade/iqtexHistoryOrderList
   #Request.Body
   {
-    "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
-    "start":"0",
-    "limit":"10",
-    "currencyId":"0",
-    "version":"01"
+    access_token=1e26b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=LTC/USDT&version=01
   }
 #response
 {
