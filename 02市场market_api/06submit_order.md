@@ -30,7 +30,7 @@
 POST https://api.5iquant.org/api/trade/submitOrder
 #Request.Body
 {
-  access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01&currencyId=34&num=2000&price=2&type=buy
+  access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&version=01&currencyName=ETH/BTC&num=2000&price=2&type=buy
 };
 
 # response
