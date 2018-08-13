@@ -12,7 +12,7 @@
   | :---| :---| :---| :---|
   | start| Number| no| page load,The default value is 0|
   | limit| Number| no| How many data per page,The default value is 10|
-  | currencyId| Number| no| pass the corresponding currencyId (currency pair Id) according to user requirements,The default value is 0|
+  | currencyIName| String| no| pass the corresponding currencyName (currency pair name) according to user requirements,Default check all|
  
 * Return value description:
 
@@ -42,11 +42,7 @@
   POST https://api.5iquant.org/api/trade/iqtexHistoryTradeList
   #Request.Body
   {
-    "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
-    "start":"0",
-    "limit":"10",
-    "currencyId":"0"，
-    "version":"01"
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=IQT/BTC&version=01
   };
 
 # response
