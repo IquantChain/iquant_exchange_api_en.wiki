@@ -32,7 +32,6 @@
   |type|String|type buy (buy) sell (sell)|
   |pairName|String|currency pair name|
   |turnover|String|transaction amount|
-  |tradeId|Integer|OrderId|
   |nowTime|Long|transaction time|
 
 * Example:
