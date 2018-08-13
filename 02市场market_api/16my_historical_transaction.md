@@ -12,7 +12,7 @@
   | :---| :---| :---| :---|
   | start| Number| no| page load,The default value is 0|
   | limit| Number| no| How many data per page,The default value is 10|
-  | currencyIName| String| no| pass the corresponding currencyName (currency pair name) according to user requirements,Default check all|
+  | currencyName| String| no| pass the corresponding currencyName (currency pair name) according to user requirements,Default check all|
  
 * Return value description:
 
