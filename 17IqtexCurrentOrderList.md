@@ -33,7 +33,6 @@
   |num|String|quantity|
   |pairNames|String|Delegated currency pair name|
   |type|String|delegation type (buy) |
-  |currencyId|Integer|trusted currency pair ID|
   |pairName|String|trusted currency pair name|
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
@@ -45,7 +44,7 @@
   POST https://api.5iquant.org/api/trade/iqtexCurrentOrderList
   #Request.Body
   {
-    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyId=0&version=01
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=0&version=01
   }
 
 # response
@@ -68,7 +67,6 @@
         "num": "0.3",
         "pairNames": "IQT_BTC",
         "type": "sell",
-        "currencyId": 34,
         "pairName": "IQT/BTC"
       }
       ],
