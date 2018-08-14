@@ -29,4 +29,4 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [IqtexCancelOrder](19iqtexCancelOrder)<br>
 ***
 
-If you have any problems using the API, please contact us at https://api.5iquant.org or https://ex.5iquant.org
+If you have any problems using the API, please contact us at https://api.5iquant.org
