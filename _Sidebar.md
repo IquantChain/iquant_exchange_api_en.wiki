@@ -23,6 +23,7 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [SubmitOrder](06submit_order)<br>
 * [MyTrades](13myTrades)<br>
 * [MyOrder](12myOrders)<br>
+* [MyDelegations](myDelegations)<br>
 * [My Historical Transaction](16my_historical_transaction)<br>
 * [Iqtex History Order List](15iqtexHistoryOrderList)<br>
 * [IqtexCurrentOrderList](17IqtexCurrentOrderList)<br>
