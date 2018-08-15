@@ -9,7 +9,6 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Code Error Description](02error_code)<br>
 * [Common Parameter Description](03public_parameter)<br>
 **Market API**
-* [Market List](11market_list)<br>
 * [Quote Infos](08quote-Infos)<br>
 * [Latest Deal](20latest_deal)<br>
 * [Acquire K-Line Data](05market_history)<br>
@@ -22,12 +21,10 @@ Open and simple, the iquant API ensures that you can build your own trading tool
 * [Currency tradePair](24tradePair)<br>
 * [SubmitOrder](06submit_order)<br>
 * [Order Status](get_order_status)<br>
-* [MyTrades](13myTrades)<br>
-* [MyOrder](12myOrders)<br>
 * [MyDelegations](myDelegations)<br>
-* [My Historical Transaction](16my_historical_transaction)<br>
 * [Iqtex History Order List](15iqtexHistoryOrderList)<br>
 * [IqtexCurrentOrderList](17IqtexCurrentOrderList)<br>
+* [My Historical Transaction](16my_historical_transaction)<br>
 * [IqtexCancelOrder](19iqtexCancelOrder)<br>
 ***
 
