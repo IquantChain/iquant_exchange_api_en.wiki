@@ -13,6 +13,7 @@
   |start|Number|no|page load, default 0|
   |limit|Number|no|How many data per page,default 10|
   |currencyName|String|no|pass the corresponding currencyName (currency pair Name) according to user requirements,Default check all.|
+  |status|String|no|order status, if not entered, the default check status is executed order.Status: -1 is revocation, 2 is full transaction|
 
 * Return value description:
 
