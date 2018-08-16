@@ -4,7 +4,7 @@
 
 * Request type：POST 
 
-* Request Url：https://api.5iquant.org/api/01/market/quoteInfos
+* Request Url：https://api.5iquant.org/api/market/quoteInfos
 
 * Request parameter: None
 
@@ -126,13 +126,13 @@
 
 * Request type：POST 
 
-* Request Url：https://api.5iquant.org/api/01/market/currencyQuote
+* Request Url：https://api.5iquant.org/api/market/currencyQuote
 
 * Request parameter: 
 
   | name| type| required| description|
   | :--- | :--- | :--- | :--- |
-  | currencyId | String | Yes | Currency pair ID, can be viewed through <Quote Information> |
+  | currencyName | String | Yes | Currency pair Name, can be viewed through <Quote Information> |
 
 * Return value description：
 
@@ -148,8 +148,7 @@
   | low24Hour| String| 24H minimum transaction price|
   | volume24Hour| String| 24H volume|
   | volumeCoin24Hour| String| 24H turnover|
-  | currencyIdentity| String| Currency pair name|
-  | currencyId| String| Currency pair ID|
+  | currencyName| String| Currency pair name|
   | latestPriceUSD| String| The latest transaction price (US dollar)|
   | latestPriceCNY| String| The latest transaction price (RMB)|
 
@@ -160,7 +159,7 @@
 # Request
   POST https://api.5iquant.org/api/market/currencyQuote
 ##  Request.Body：
-       version=01&currencyId=36
+       version=01&currencyName=ETH_BTC
 # Response
 {
   "success": true,
@@ -172,9 +171,8 @@
     "high24Hour": "0.510166",
     "low24Hour": "0.510166",
     "volume24Hour": "2.618",
-    "currencyIdentity": "ETH/BTC",
+    "currencyName": "ETH_BTC",
     "latestPriceUSD": "4200.98",
-    "currencyId": 36,
     "volumeCoin24Hour": "1.335615",
     "latestPriceCNY": "28508.45"
   }
