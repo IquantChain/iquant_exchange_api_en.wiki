@@ -1,8 +1,8 @@
 # API call instruction
 
-1. All requests based on the Https protocol should set the request header Content-Type to: 'application/json'.
+1. All requests based on the Https protocol should set the request header Content-Type to: 'application/x-www-form-urlencoded'.
 
-2. All input and output data are in JSON format.
+2. All output data are in JSON format.
 
 3. Access the root URL: https://api.5iquant.org
 
