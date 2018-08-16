@@ -22,6 +22,7 @@
   |success|Boolean|Request success or not|、
   |ret|string|corresponding code|
   |msg| string | prompt information|
+  |data| collection |data for querying order status|
 
 * Example:
 
@@ -38,6 +39,8 @@ POST https://api.5iquant.org/api/trade/submitOrder
    "success": true,
    "ret": "200",
    "msg": "submitOrderSucceeded",
-   "data": {}
+   "data": {
+               1234
+           }
 }
 ```
