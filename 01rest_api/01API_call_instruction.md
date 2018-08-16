@@ -12,8 +12,6 @@
 
 6. Access to the market API requires a public request to carry a public request parameter. See the public parameter API and the corresponding API for details.
 
-7. Request submission frequency: 20 times per IP per IP (for transaction and account API); no restrictions on market API**
-
 ## Get token
 
 To get a token, you need to log in to [iquant] (https://api.5iquant.org/) and get access\_token in "My - Security Settings - Get Token".
@@ -21,4 +19,4 @@ To get a token, you need to log in to [iquant] (https://api.5iquant.org/) and ge
 >access\_token: Mark the login information of the API caller
 
 
-**Note: access\_token is equivalent to your login information. For your user information and asset security. After access\_token expires, you need to re-acquire your login information.
+**Note: access\_token is equivalent to your login information. For your user information and asset security, After access\_token expires, you need to re-acquire your login information.
