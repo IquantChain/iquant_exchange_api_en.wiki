@@ -2,7 +2,7 @@
 
 * Request description：Obtain information on the price of all currencies on the market
 
-* Request type：GET 
+* Request type：POST 
 
 * Request Url：https://api.5iquant.org/api/01/market/quoteInfos
 
@@ -42,9 +42,9 @@
 
 ```
 # Request
-  GET https://api.5iquant.org/api/market/quoteInfos?version=01
+  POST https://api.5iquant.org/api/market/quoteInfos
 ##  Request.Body：
-
+     version=01
 # Response
 {
   "success": true,
@@ -124,7 +124,7 @@
 
 * Request description：Get quote information for a currency pair in the market
 
-* Request type：GET 
+* Request type：POST 
 
 * Request Url：https://api.5iquant.org/api/01/market/currencyQuote
 
@@ -158,9 +158,9 @@
 
 ```
 # Request
-  GET https://api.5iquant.org/api/market/currencyQuote?currencyId=36&version=01
+  POST https://api.5iquant.org/api/market/currencyQuote
 ##  Request.Body：
-
+       version=01&currencyId=36
 # Response
 {
   "success": true,
