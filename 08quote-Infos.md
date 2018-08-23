@@ -29,10 +29,8 @@
   | latestPriceCNY| String| The latest transaction price (RMB)|
   | currencyNames| String| The name of the currency can be used as a path parameter|
   | high24Hour| String| 24H highest transaction price|
-  | currencyName| String|Currency pair name|
   | volume24Hour| String| 24H volume|
   | minSellFee| String| Minimum selling fee|
-  | currencyId| String| Currency pair ID|
   | sellFee| String| Selling fee|
   | volumeCoin24Hour| String| 24H turnover|
   | mineMarketList| String| Mining area information|
@@ -65,10 +63,8 @@
             "latestPriceCNY": "0.00",
             "currencyNames": "IQT_CNT",
             "high24Hour": "0.37",
-            "currencyName": "IQT/CNT",
             "volume24Hour": "0",
             "minSellFee": "0.0",
-            "currencyId": 128,
             "sellFee": "0.2",
             "volumeCoin24Hour": "0"
           }
@@ -84,10 +80,8 @@
             "latestPriceCNY": "0.00",
             "currencyNames": "BTC_CNT",
             "high24Hour": "1",
-            "currencyName": "BTC/CNT",
             "volume24Hour": "0",
             "minSellFee": "0.0",
-            "currencyId": 126,
             "sellFee": "0.2",
             "volumeCoin24Hour": "0"
           }
@@ -107,10 +101,8 @@
             "latestPriceCNY": "1.01",
             "currencyNames": "IQT_BTC",
             "high24Hour": "0.0000181",
-            "currencyName": "IQT/BTC",
             "volume24Hour": "0",
             "minSellFee": "0.0",
-            "currencyId": 34,
             "sellFee": "0.2",
             "volumeCoin24Hour": "0"
           }
