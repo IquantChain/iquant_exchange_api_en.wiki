@@ -34,7 +34,6 @@
   |tradeNum|String|Number of transactions |
   |pairNames|String|Delegated currency pair name|
   |type|String|delegation type (buy) |
-  |pairName|String|trusted currency pair name|
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
 
@@ -63,7 +62,6 @@
           "addTime": 1532595786579,
           "closing": "100%",
           "num": "1.85",
-          "pairName": "LTC/USDT",
           "pairNames": "LTC_USDT",
           "price": "1.85225",
           "tradeNum": "1.85",
