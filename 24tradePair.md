@@ -29,9 +29,8 @@
 # request
    POST https://api.5iquant.org/api/trade/tradePair/ETH_BTC
 ## Request body:
-{
-          "version":"01"
-};
+          version=01
+
 # response
 {
    "success": true,
