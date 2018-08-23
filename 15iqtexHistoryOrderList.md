@@ -43,9 +43,8 @@
 #request
   POST https://api.5iquant.org/api/trade/iqtexHistoryOrderList
   #Request.Body
-  {
     access_token=1e26b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=LTC/USDT&version=01
-  }
+
 #response
 {
   "success": true,
