@@ -10,7 +10,7 @@
 
 | Name | Type | Must lose | Description|
 | :--- | :--- | :--- | :--- |
-|id|string|not necessarily lost|order id, can be returned through the order interface|
+|id|string|yes|order id, can be returned through the order interface|
 
 * Return value description:
 
