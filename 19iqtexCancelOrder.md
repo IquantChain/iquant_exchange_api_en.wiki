@@ -26,11 +26,8 @@
 # request
 POST https://api.5iquant.org/api/trade/iqtexCancelOrder
 #Request.Body
-{
-   "access_token":"1ee6b4d9-28dd-40b7-8205-bbb20def1542",
-   "orderId":"1",
-   "version":"01"
-}
+   access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&orderId=1&version=01
+
 
 # response
 {
