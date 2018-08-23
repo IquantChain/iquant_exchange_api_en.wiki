@@ -40,9 +40,7 @@
 # request
   POST https://api.5iquant.org/api/trade/iqtexHistoryTradeList
   #Request.Body
-  {
     access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=IQT/BTC&version=01
-  };
 
 # response
 {
