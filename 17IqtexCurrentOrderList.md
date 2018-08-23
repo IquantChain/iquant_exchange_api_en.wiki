@@ -32,7 +32,6 @@
   |orderId|Integer|order number|
   |price|String|price|
   |num|String|quantity|
-  |pairNames|String|Delegated currency pair name|
   |type|String|delegation type (buy) |
   |pairName|String|trusted currency pair name|
   |navigatePages|Integer|Navigation Page Numbers|
@@ -65,8 +64,7 @@
         "price": "0.8358252",
         "num": "0.3",
         "pairNames": "IQT_BTC",
-        "type": "sell",
-        "pairName": "IQT/BTC"
+        "type": "sell"
       }
       ],
     "navigatePages": 5,
