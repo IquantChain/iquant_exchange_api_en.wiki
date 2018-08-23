@@ -21,7 +21,6 @@
 |msg| string | prompt information, prompt order status |
 |data| |Data|
 |orderId| Integer|Order id|
-|pairName|string|trusted currency pair name|
 |pairNames|String|Delegated currency pair name|
 |type|string|delegation type (buy) |
 |price|string|price|
@@ -51,7 +50,6 @@
            "tradeNum": "0",
            "pairNames": "BCH_BTC",
            "type": "buy",
-           "pairName": "BCH/BTC"
          }
 }
 ```
