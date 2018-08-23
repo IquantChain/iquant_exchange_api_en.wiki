@@ -34,10 +34,7 @@
 # request
   POST https://api.5iquant.org/api/trade/myAssets/ETH_BTC
   #Request.Body
-  {
-    "access_token":"1eee6b4d9-28dd-40b7-8205-bbb20def1549",
-    "version":"01"
-  };
+    access_token=1eee6b4d9-28dd-40b7-8205-bbb20def1549&version=01
 
 # response
 {
