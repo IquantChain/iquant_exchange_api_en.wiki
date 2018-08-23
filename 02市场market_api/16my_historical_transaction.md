@@ -40,7 +40,7 @@
 # request
   POST https://api.5iquant.org/api/trade/iqtexHistoryTradeList
   #Request.Body
-    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=IQT/BTC&version=01
+    access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=IQT_BTC&version=01
 
 # response
 {
@@ -65,7 +65,7 @@
 			"num": "0.9",
 			"fee": "0.00000002",
 			"type": "sell",
-			"pairName": "IQT/BTC",
+			"pairName": "IQT_BTC",
 			"turnover": "0.00000756",
 			"nowTime": 1533095757621
 		}],
