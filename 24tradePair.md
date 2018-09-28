@@ -20,7 +20,7 @@
   | ret| String | corresponding code |
   | msg| String | prompt information|
   |minTradeNum|String |minimum order quantity|
-  |minTradeCap|String |minimum order amount|
+  |minPrice|String |minimum order price|
   |currencyDigitalNum|Integer|order maximum number of decimal places|
 
 * Example:
@@ -38,7 +38,7 @@
    "msg":"",
    "data":{
      "minTradeNum": "0.005",
-     "minTradeCap":"0.00001",
+     "minPrice":"0.00001",
      "currencyDigitalNum": 6
    }
 }
