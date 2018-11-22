@@ -14,3 +14,5 @@
   | 1003| String| The number of orders is too small|
   | 1004| String| Currency pair does not exist|
   | 1005| String| The completed order is irrevocable|
+  | 2014| String| Request initiation time exceeds server limit|
+  | 2017| String| Signature error|
