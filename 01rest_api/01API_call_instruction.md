@@ -12,6 +12,8 @@
 
 6. Access to the market API requires a public request to carry a public request parameter. See the public parameter API and the corresponding API for details.
 
+7.Signature generation rules: the parameters in the request body (Request. Body) are encrypted by MD5 and capitalized according to ASCII from small to large, then the obtained strings are spliced together with the time stamp in the request head, the obtained values are encrypted by SHA-1, and the final generated values are signatures.
+
 ## Get token
 
 To get a token, you need to log in to [iquant] (https://api.5iquant.org/) and get access\_token in "My - Security Settings - Get Token".
