@@ -2,7 +2,7 @@
 
 * Request Description: Withdrawal
 
-* Request address: https://api.5iquant.org/api/trade/iqtexCancelOrde
+* Request address: https://api.5iquant.org/api/trade/iqtexCancelOrder
 
 * Request Type: POST
 
