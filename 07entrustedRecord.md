@@ -2,7 +2,7 @@
 
 * Request Description: Get real-time data of my delegate record
 
-* Request address: ttps://api.5iquant.org/api/trade/entrustedRecord/${path}
+* Request address: https://api.5iquant.org/api/trade/entrustedRecord/${path}
 
 * Request Type: POST
 
