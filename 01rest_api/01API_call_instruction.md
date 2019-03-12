@@ -16,7 +16,7 @@
 
 ## Get token
 
-To get a token, you need to log in to [iquant] (https://api.5iquant.org/) and get access\_token in "My - Security Settings - Get Token".
+To get a token, you need to log in to [iquant] (https://api.5iqt.org/) and get access\_token in "My - Security Settings - Get Token".
 
 >access\_token: Mark the login information of the API caller
 
