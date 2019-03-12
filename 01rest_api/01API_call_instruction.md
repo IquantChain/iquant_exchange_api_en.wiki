@@ -4,7 +4,7 @@
 
 2. All output data are in JSON format.
 
-3. Access the root URL: https://api.5iquant.org
+3. Access the root URL: https://api.5iqt.org
 
 4. Personal information API, transaction API, and asset API related interfaces require login information. The login information data is placed in the public parameter of the HTTP request, and the authorization is the signature result string. 
 
