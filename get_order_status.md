@@ -2,7 +2,7 @@
 
 * Request description: According to the information (order id) returned when the order is placed, the user corresponding order information is obtained.
 
-* Request address: https://api.5iquant.org/api/trade/getOrderStatus
+* Request address: https://api.5iqt.org/api/trade/getOrderStatus
 
 * Request Type: POST
 
@@ -29,11 +29,11 @@
 |closing|string|currency rate|
 |addTime|13 bit timestamp|delegation time|
 
-* Example:
+* Example:https://api.5iqt.org/api/trade/getOrderStatus?access_token=1ee6b4d9-28dd-40b7-8205-bbb20defsa542&version=01&id=1234
 
 ```
 #request
-  POST https://api.5iquant.org/api/trade/getOrderStatus
+  POST https://api.5iqt.org/api/trade/getOrderStatus
   #Request.Body
     Access_token=1ee6b4d9-28dd-40b7-8205-bbb20defsa542&version=01&id=1234
 #response
