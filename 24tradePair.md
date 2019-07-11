@@ -23,12 +23,12 @@
   |minPrice|String |minimum order price|
   |currencyDigitalNum|Integer|order maximum number of decimal places|
 
-* Example:https://api.5iqt.org/api/trade/tradePair/ETH_BTC?version=01
+* Example: https://api.5iqt.org/api/trade/tradePair/ETH_BTC?version=01
 
 ```
 # request
    POST https://api.5iqt.org/api/trade/tradePair/ETH_BTC
-## Request body:
+## Request.params:
           version=01
 
 # response
