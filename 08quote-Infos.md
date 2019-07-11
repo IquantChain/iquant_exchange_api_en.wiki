@@ -36,12 +36,12 @@
   | mineMarketList| String| Mining area information|
 
 
-* Example：
+* Example：https://api.5iquant.org/api/market/quoteInfos?version=01
 
 ```
 # Request
   POST https://api.5iquant.org/api/market/quoteInfos
-##  Request.Body：
+##  Request. params：
      version=01
 # Response
 {
