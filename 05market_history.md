@@ -30,19 +30,13 @@
   |v|array|volume|
   |nextTime|String|Time of the next K-line column If there is no data during the request, the status code is no_data|
 
-* Example:
+* Example:https://api.5iqt.org/api/market/history?symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400&version=01
 
 ```
 # request
-POST https://api.5iquant.org/api/market/history
-#Request.Body
-{
-  -- public parameters --
-  "symbol": "ETH_BTC",
-  "resolution": "1440",
-  "from":"1531238400",
-  "to":"1532102400"
-}
+POST https://api.5iqt.org/api/market/history
+#Request. params
+    symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400&version=01
 # response
 {
   "s": "ok",
