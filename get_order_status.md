@@ -34,7 +34,7 @@
 ```
 #request
   POST https://api.5iqt.org/api/trade/getOrderStatus
-  #Request.Body
+  #Request.params
     Access_token=1ee6b4d9-28dd-40b7-8205-bbb20defsa542&version=01&id=1234
 #response
 {
