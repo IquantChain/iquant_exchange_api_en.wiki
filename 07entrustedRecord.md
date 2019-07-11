@@ -2,7 +2,7 @@
 
 * Request Description: Get real-time data of my delegate record
 
-* Request address: https://api.5iquant.org/api/trade/entrustedRecord/${path}
+* Request address: https://api.5iqt.org/api/trade/entrustedRecord/${path}
 
 * Request Type: POST
 
@@ -26,12 +26,12 @@
   |num|String |quantity|
   |type|String |type buy (buy) sell (sell)|
 
-* Example:
+* Example:https://api.5iqt.org/api/trade/entrustedRecord/ETH_BTC?version=01
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/entrustedRecord/ETH_BTC
-## request body:
+  POST https://api.5iqt.org/api/trade/entrustedRecord/ETH_BTC
+## request params:
     version=01
 # response
 {
