@@ -2,7 +2,7 @@
 
 * Request Description: Get real-time data of current assets
 
-* Request address: https://api.5iquant.org/api/trade/myAssets/${path}
+* Request address: https://api.5iqt.org/api/trade/myAssets/${path}
 
 * Request Type: POST
 
@@ -28,12 +28,12 @@
   |AssetFrozon|String|freeze quantity|
   |name|String|currency name|
 
-* Example:
+* Example:https://api.5iqt.org/api/trade/myAssets/ETH_BTC?access_token=1eee6b4d9-28dd-40b7-8205-bbb20def1549&version=01
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/myAssets/ETH_BTC
-  #Request.Body
+  POST https://api.5iqt.org/api/trade/myAssets/ETH_BTC
+  #Request. params
     access_token=1eee6b4d9-28dd-40b7-8205-bbb20def1549&version=01
 
 # response
