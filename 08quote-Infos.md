@@ -4,7 +4,7 @@
 
 * Request type：POST 
 
-* Request Url：https://api.5iquant.org/api/market/quoteInfos
+* Request Url：https://api.5iqt.org/api/market/quoteInfos
 
 * Request parameter: None
 
@@ -36,11 +36,11 @@
   | mineMarketList| String| Mining area information|
 
 
-* Example：https://api.5iquant.org/api/market/quoteInfos?version=01
+* Example：https://api.5iqt.org/api/market/quoteInfos?version=01
 
 ```
 # Request
-  POST https://api.5iquant.org/api/market/quoteInfos
+  POST https://api.5iqt.org/api/market/quoteInfos
 ##  Request. params：
      version=01
 # Response
@@ -118,7 +118,7 @@
 
 * Request type：POST 
 
-* Request Url：https://api.5iquant.org/api/market/currencyQuote
+* Request Url：https://api.5iqt.org/api/market/currencyQuote
 
 * Request parameter: 
 
@@ -145,12 +145,11 @@
   | latestPriceCNY| String| The latest transaction price (RMB)|
 
 
-* Example：
-
+* Example：https://api.5iqt.org/api/market/currencyQuote?version=01&currencyName=ETH_BTC
 ```
 # Request
-  POST https://api.5iquant.org/api/market/currencyQuote
-##  Request.Body：
+  POST https://api.5iqt.org/api/market/currencyQuote
+##  Request. params：
        version=01&currencyName=ETH_BTC
 # Response
 {
