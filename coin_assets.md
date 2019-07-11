@@ -4,7 +4,7 @@ Coin asset
 
 * Request Type: POST
 
-* Request address: https://api.5iquant.org/api/assets/iqtCurrencyUser
+* Request address: https://api.5iqt.org/api/assets/iqtCurrencyUser
 
 * Request parameters: None
 
@@ -27,11 +27,11 @@ Coin asset
   | num| string | total amount |
   | CNY| String|Total amount converted to RMB|
 
-* Example:
+* Example:https://api.5iqt.org/api/assets/iqtCurrencyUser?version=01&access_token=12e6b4d9-28cd-40b7-8205-bbb20def1245
 
 ```
 # request
-  POST https://api.5iquant.org/api/assets/iqtCurrencyUser
+  POST https://api.5iqt.org/api/assets/iqtCurrencyUser
 ## Request.Body:
        version=01&access_token=12e6b4d9-28cd-40b7-8205-bbb20def1245
 
