@@ -2,7 +2,7 @@
 
 * Request Description: Get the current currency pair query order limit real-time data
 
-* Request address: https://api.5iquant.org/api/trade/tradePair/${path}
+* Request address: https://api.5iqt.org/api/trade/tradePair/${path}
 
 * Request Type: POST
 
@@ -23,11 +23,11 @@
   |minPrice|String |minimum order price|
   |currencyDigitalNum|Integer|order maximum number of decimal places|
 
-* Example:
+* Example:https://api.5iqt.org/api/trade/tradePair/ETH_BTC?version=01
 
 ```
 # request
-   POST https://api.5iquant.org/api/trade/tradePair/ETH_BTC
+   POST https://api.5iqt.org/api/trade/tradePair/ETH_BTC
 ## Request body:
           version=01
 
