@@ -2,7 +2,7 @@
 
 * Request Description: Get my current commissioned real-time data
 
-* Request address: https://api.5iquant.org/api/trade/iqtexCurrentOrderList
+* Request address: https://api.5iqt.org/api/trade/iqtexCurrentOrderList
 
 * Request Type: POST
 
@@ -37,12 +37,12 @@
   |navigatePages|Integer|Navigation Page Numbers|
   |navigatepageNums|Array|All Navigation Page Numbers|
 
-* Example:
+* Example:https://api.5iqt.org/api/trade/iqtexCurrentOrderList?access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=0&version=01
 
 ```
 # request
-  POST https://api.5iquant.org/api/trade/iqtexCurrentOrderList
-  #Request.Body
+  POST https://api.5iqt.org/api/trade/iqtexCurrentOrderList
+  #Request.params
     access_token=1ee6b4d9-28dd-40b7-8205-bbb20def1542&start=0&limit=10&currencyName=0&version=01
 
 # response
